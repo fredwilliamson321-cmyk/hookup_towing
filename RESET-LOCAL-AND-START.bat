@@ -1,0 +1,6 @@
+@echo off
+echo Cleaning old Next.js cache...
+if exist .next rmdir /s /q .next
+echo Starting Hook Up Towing on localhost:3000...
+npm run dev
+pause
